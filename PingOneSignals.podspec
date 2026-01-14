@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name                    = 'PingOneSignals'
-  s.version                 = '5.3.0'
+  s.version                 = '5.4.0'
   s.summary                 = 'PingOne Signals iOS SDK'
   s.description             = 'PingOne Signals SDK for iOS provides functionality to integrate with PingOne risk APIs.'
   s.swift_versions          = ['5.0', '6.0']

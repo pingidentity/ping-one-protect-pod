@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/PingOneSignals.framework/Info.plist</key>
 		<data>
-		RB6iNFwr0hWIwd8JbiK5UuBJtDg=
+		GZc4WovG7VbJBDmc+cc4467AXZQ=
 		</data>
 		<key>ios-arm64/PingOneSignals.framework/Modules/module.modulemap</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/PingOneSignals.framework/PingOneSignals</key>
 		<data>
-		W/sjMmT3fZMOZ1+oCMCbmeSA3o4=
+		ZyTYiwCRKzsQ+ea5DaLBHWxZy4M=
 		</data>
 		<key>ios-arm64/PingOneSignals.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Info.plist</key>
 		<data>
-		RB6iNFwr0hWIwd8JbiK5UuBJtDg=
+		GZc4WovG7VbJBDmc+cc4467AXZQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Modules/module.modulemap</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/PingOneSignals</key>
 		<data>
-		kP2Kdjw6z4YWuTxs27vu408omJA=
+		P480UDACTJKemPdNg+qii5+1jJQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -73,10 +73,6 @@
 	<dict>
 		<key>ios-arm64/PingOneSignals.framework/Headers/POInitParams.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ASHW39lzf7VahYhDVymSlNeKjXs=
-			</data>
 			<key>hash2</key>
 			<data>
 			4pIyNex1JxbT60hEAeMz+aBV61gDA7/no1MOugJV0V0=
@@ -84,10 +80,6 @@
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/Headers/POSilentInitParams.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RXc6yFexXrVSHTzhqaL6aZWff04=
-			</data>
 			<key>hash2</key>
 			<data>
 			Bkn6fE1QgXqeAIJr81BaR6Yk0x5wBo0EANxizsnBwFk=
@@ -95,10 +87,6 @@
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/Headers/PingOneSignals.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			XiHBERbZkZFitRHFd1VRCR0O/CA=
-			</data>
 			<key>hash2</key>
 			<data>
 			byN2hKOtRUbDYifDWMwhzyKk0DJLd1m+eR5iZnbne0U=
@@ -106,10 +94,6 @@
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/Headers/PingOneSignalsSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Zz6cib4UDfgBWnqnYchnQPiOqBw=
-			</data>
 			<key>hash2</key>
 			<data>
 			GhL/nZi+XHfionrsrlgzcJo97dDRNrjtOb2pAz/CNfE=
@@ -117,21 +101,13 @@
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RB6iNFwr0hWIwd8JbiK5UuBJtDg=
-			</data>
 			<key>hash2</key>
 			<data>
-			/SjpRlxTo2wyZTMH8YjsxLJuAc5chQrNJ72/nsatduw=
+			aaq/d1I9p6ze2ROxAG7Bda04IPDyO+2dktkaILl2FMA=
 			</data>
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GIYyA5eRDFzQYWUULeL0B54EqVg=
-			</data>
 			<key>hash2</key>
 			<data>
 			qTrFUmlFNv43HT+pCywgSl4QFrS3bnMl3KJbN3s35Wg=
@@ -139,21 +115,13 @@
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/PingOneSignals</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			W/sjMmT3fZMOZ1+oCMCbmeSA3o4=
-			</data>
 			<key>hash2</key>
 			<data>
-			dpWDaUUsZRzjb3ToBoewdvOlZvylpE3PaQRyOup7QYQ=
+			Ef8Cv8AAloLYrHmRwr5bpo3HOMcfJVTOqAyYWIGfFCA=
 			</data>
 		</dict>
 		<key>ios-arm64/PingOneSignals.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			sQRwNo1r1u6mrpz8U84aHFz9G50=
-			</data>
 			<key>hash2</key>
 			<data>
 			UVAeNkLgLof6ox6MjJfqtSBoLggDWZW3MD3gWcB+Wtw=
@@ -161,10 +129,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Headers/POInitParams.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ASHW39lzf7VahYhDVymSlNeKjXs=
-			</data>
 			<key>hash2</key>
 			<data>
 			4pIyNex1JxbT60hEAeMz+aBV61gDA7/no1MOugJV0V0=
@@ -172,10 +136,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Headers/POSilentInitParams.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RXc6yFexXrVSHTzhqaL6aZWff04=
-			</data>
 			<key>hash2</key>
 			<data>
 			Bkn6fE1QgXqeAIJr81BaR6Yk0x5wBo0EANxizsnBwFk=
@@ -183,10 +143,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Headers/PingOneSignals.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			XiHBERbZkZFitRHFd1VRCR0O/CA=
-			</data>
 			<key>hash2</key>
 			<data>
 			byN2hKOtRUbDYifDWMwhzyKk0DJLd1m+eR5iZnbne0U=
@@ -194,10 +150,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Headers/PingOneSignalsSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Zz6cib4UDfgBWnqnYchnQPiOqBw=
-			</data>
 			<key>hash2</key>
 			<data>
 			GhL/nZi+XHfionrsrlgzcJo97dDRNrjtOb2pAz/CNfE=
@@ -205,21 +157,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RB6iNFwr0hWIwd8JbiK5UuBJtDg=
-			</data>
 			<key>hash2</key>
 			<data>
-			/SjpRlxTo2wyZTMH8YjsxLJuAc5chQrNJ72/nsatduw=
+			aaq/d1I9p6ze2ROxAG7Bda04IPDyO+2dktkaILl2FMA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GIYyA5eRDFzQYWUULeL0B54EqVg=
-			</data>
 			<key>hash2</key>
 			<data>
 			qTrFUmlFNv43HT+pCywgSl4QFrS3bnMl3KJbN3s35Wg=
@@ -227,21 +171,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/PingOneSignals</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			kP2Kdjw6z4YWuTxs27vu408omJA=
-			</data>
 			<key>hash2</key>
 			<data>
-			h/ndOJVuq/t5gd4TI7YV+0jajeznEICe0ZkbBHwJZso=
+			51impw8bEul0Oe6vguCo5UpMWq4CeYSjO1TAVre+too=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PingOneSignals.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			sQRwNo1r1u6mrpz8U84aHFz9G50=
-			</data>
 			<key>hash2</key>
 			<data>
 			UVAeNkLgLof6ox6MjJfqtSBoLggDWZW3MD3gWcB+Wtw=
